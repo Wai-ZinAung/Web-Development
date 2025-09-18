@@ -1,0 +1,66 @@
+.sidebar{
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 65px;
+    background-color: white;
+    width: 72px;
+    z-index: 200;
+    padding-top: 5px;
+}
+.siderbar-link{
+    height: 74px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+
+}
+.siderbar-link:hover{
+    background-color: lightgray;
+    cursor: pointer;
+}
+.siderbar-link img{
+    height: 24px;
+}
+.siderbar-link div{
+    font-family: roboto, Arial, Helvetica, sans-serif;
+    font-size: 10px;
+}
+.Search-button, .voice-search-button,
+.upload-icon-container,
+.youtube-apps-container,
+.notifications-icon-containers{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.Search-button .tooltip,
+.voice-search-button .tooltip,
+.upload-icon-container .tooltip,
+.youtube-apps-container .tooltip,
+.notifications-icon-containers .tooltip
+{
+   position: absolute;
+   font-size: 12px;
+    background-color:gray;
+    color:white;
+    padding: 4px 8px;
+    bottom: -30px;
+    border-radius: 2px; 
+    opacity: 0;
+    transition: all 0.3s ease-in-out;
+    pointer-events: none;
+    white-space: nowrap;
+}
+.Search-button:hover .tooltip,
+.voice-search-button:hover .tooltip,
+.upload-icon-container:hover .tooltip,
+.youtube-apps-container:hover .tooltip,
+.notifications-icon-containers:hover .tooltip{
+    opacity: 1;
+}
